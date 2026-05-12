@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+    <title>Begi Digital Market</title>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <!-- LOGO -->
+        <div class="logo">
+            UA
+        </div>
+
+<!-- NAVIGATION -->
+
+<nav id="menu">
+
+    <ul>
+
+        <li><a href="#HOME">Home</a></li>
+
+        <li><a href="#ABOUT">About</a></li>
+
+        <li><a href="#BLOG">BLOG</a></li>
+
+        <li><a href="#CONTACT">Contact</a></li>
+
+    </ul>
+
+</nav>
+        <input type="checkbox" name="" id="">
+        <label for="">
+            <i class="fa-solid fa-bars menu-open fa-solid fa-x-mark menu-close"></i>         
+        </label>
+        <div class="mobile-menu">
+            <a href="index.html">HOME</a>
+             <a href="#About">ABOUT</a>
+              <a href="#BLOG">BLOG</a>
+              <a href="#PORTFOLIO">PORTFOLIO</a>
+              <a href="#CONTACT">CONTACT</a>
+             </div>     
+  </div>
+
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <!-- HERO CONTENT -->
+        <div class="hero-content">
+
+            <h1>
+                Baga Nagaan gara Gabaa Dijiitaalaa Begii Keessanii Dhuftan
+            </h1>
+
+        <!-- HERO IMAGE -->
+        <img src="Begidigitalmarket.jpg" class="photo">
+            <p>
+          Kun Amanamummaafi Haqummaan Website isin Tajaajiluudha
+            </p>
+            <button>Get Started</button>
+            
+        </div>
+
+    </section>
+            
+            <section id="contact">
+  <div class="card">
+    <h2></h2>
+    <br>
+    <p>
+      Nu Quunnamuuf:<br><br>
+      <a href="mailto:begidigitalmarket@gmail.com">
+        begidigitalmarket@gmail.com
+      </a>
+    </p>
+  </div>
+</section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+
+    <section class="services">
+
+        <div class="card">
+
+            <h3>
+                Service 1
+            </h3>
+
+            <p>
+                service description
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                Service 2
+            </h3>
+
+            <p>
+                Service Description
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                Service 3
+            </h3>
+
+            <p>
+                Service Description
+            </p>
+
+        </div>
+      <section class="scroll-section">
+
+
+</section>
+
+    </section>
+
+    <!-- ================= GALLERY SECTION ================= -->
+
+    <section class="gallery">
+
+        <img src="Lshape.png">
+
+        <img src="2.jpg">
+
+        <img src="3.jpg">
+        
+        <img src="4.jpg">
+
+        <img src="1.jpg">
+          </section>
+
+    <!-- ================= HORIZONTAL SCROLL ================= -->
+
+    <section class="scroll-section">
+
+        <div class="scroll-container">
+
+            <div class="box">Website Design</div>
+
+            <div class="box">App Design</div>
+
+            <div class="box">Website Development</div>
+
+            <div class="box">App Development</div>
+
+        </div>
+      <section class="scroll-section">
+
+</section>
+        
+
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <form>
+
+        <input type="text" placeholder="Enter Your Name">
+
+        <input type="email" placeholder="Enter your Email">
+
+        <textarea placeholder="Message"></textarea>
+
+        <button type="submit">Send</button>
+
+    </form>
+
+</section>
